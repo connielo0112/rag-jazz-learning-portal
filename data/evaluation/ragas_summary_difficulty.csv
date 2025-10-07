@@ -1,0 +1,7 @@
+difficulty,mode,faithfulness,answer_relevancy
+advanced,normal,0.813,0.961
+advanced,reasoned,0.934,0.969
+basic,normal,0.795,0.959
+basic,reasoned,0.72,0.999
+intermediate,normal,0.962,0.929
+intermediate,reasoned,0.871,0.962

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment / Secrets
+.env
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+.cache/
+
+
+# Data and Artifacts
+data/midi/*.wav
+
+# Local database files
+*.db
+*.db.lock
+
+# OS and temporary files
+.DS_Store
+
+# Word docs / drafts
+*.docx

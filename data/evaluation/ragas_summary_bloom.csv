@@ -1,0 +1,11 @@
+bloom_level,mode,faithfulness,answer_relevancy
+Analyze,normal,0.817,0.923
+Analyze,reasoned,0.874,0.977
+Apply,normal,0.938,0.981
+Apply,reasoned,0.918,1.0
+Create,normal,0.941,0.983
+Create,reasoned,0.943,0.967
+Remember,normal,0.591,0.959
+Remember,reasoned,0.439,0.997
+Understand,normal,1.0,0.929
+Understand,reasoned,0.936,0.952
