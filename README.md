@@ -125,6 +125,8 @@ python src/pipeline/loaders.py
 ```bash
 streamlit run src/interface/app.py
 ```
+Once started, open the URL displayed in the terminal (usually http://localhost:8501
+) to access the app.
 
 ---
 
