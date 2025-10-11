@@ -1,11 +1,5 @@
 # Music Architect – Jazz Personal Learning Portal (PLP)
 
-**Author:** Hsin Tung Lo (Connie)  
-**Institution:** Carnegie Mellon University – Heinz College  
-**Type:** Academic MVP / RAG Learning Application  
-
----
-
 ## Overview
 
 Music Architect is an AI-powered Personal Learning Portal (PLP) designed to help learners understand jazz theory, history, and style through a combination of Retrieval-Augmented Generation (RAG), audio examples, and interactive quizzes.
